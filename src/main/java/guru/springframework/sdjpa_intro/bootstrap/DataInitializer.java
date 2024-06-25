@@ -1,5 +1,6 @@
 package guru.springframework.sdjpa_intro.bootstrap;
 
+import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.boot.CommandLineRunner;
 import org.springframework.stereotype.Component;
 
@@ -9,7 +10,8 @@ import guru.springframework.sdjpa_intro.domain.Book;
 public class DataInitializer implements CommandLineRunner {
 
     private final BookRepository bookRepository;
-
+    
+    @Autowired
     public DataInitializer(BookRepository bookRepository) {
         this.bookRepository = bookRepository;
     }
